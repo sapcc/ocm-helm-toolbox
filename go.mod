@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/sapcc/go-api-declarations v1.25.1
-	github.com/sapcc/go-bits v0.0.0-20261207105343-eebd8c4cbfc2
+	github.com/sapcc/go-bits v0.0.0-20261210170130-49c6c2318063
 	github.com/spf13/cobra v1.10.2
 	go.podman.io/image/v5 v5.41.1
 	go.xyrillian.de/gg v1.22.0
